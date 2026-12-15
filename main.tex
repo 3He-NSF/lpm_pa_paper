@@ -162,7 +162,7 @@ Previous experiments successfully observed field-induced magnetic Bragg reflecti
 % This long pulse duration and compact magnet design offer the potential for high-field polarized neutron diffraction.
 
 In this study, we demonstrate stroboscopic TOF polarized neutron diffraction under long pulsed magnetic fields and apply this technique to CuFe$_{1-x}$Ga$_x$O$_2$ ($x=0.035$).
-This compound exhibits a ferroelectric incommensurate magnetic phase with a proper-screw spin structure a propagation vector of $\mathbf{q}=(q,q,3/2)$ ($q \approx 0.203$) at zero magnetic field.
+This compound exhibits a ferroelectric incommensurate magnetic phase with a proper-screw spin structure a propagation vector of $\mathbf{q}=(q,q,3/2)$ ($q = 0.203$) at zero magnetic field.
 A field-induced phase transition occurs at approximately 10 T for a magnetic field applied along the $c$ axis.
 Previous neutron diffraction measurements revealed changes in the magnetic Bragg reflection intensities across this transition \cite{nakajima_stroboscopic_2024}.
 However, the magnetic structure of the high-field phase remains unclear, particularly the orientation of the magnetic moments.
@@ -175,10 +175,6 @@ We performed polarized neutron diffraction on this field-induced phase to invest
 
 
 \section{Experimental Details}
-
-% 全体のセットアップ
-% 個々の装置
-
 The polarized neutron diffraction experiments were performed at the small-angle and wide-angle neutron TOF diffractometer TAIKAN in MLF of J-PARC \cite{takata_design_2015}.
 The experimental setup is shown in Fig.\ref{fig:setup}.
 The sample position of TAIKAN is 14.35 m away from a neutron moderator.
@@ -186,7 +182,11 @@ A neutron wavelength range of TAIKAN is 0.7 to 7.7 \AA by the TOF method.
 The detector of TAIKAN is composed of four detector banks of small-, middle-, high-angle, and backward detector banks.
 Among these detector banks, the high-angle detector bank was used for the measurement of the magnetic reflection in high fields, and the small-angle detector bank was used for the evaluation of the total neutron polarization.
 An incident neutron beam and scattered neutrons were polarized by a V-sharped Fe/Si supermirror.
-Two guide magnetic which generate a magnetic field in vertical to maintain the neutron polarization were installed before and after the sample magnet.
+The V-shaped Fe/Si supermirror analyzer and a collimator are on the x-, y-, and $\theta$-stages to detect the magnetic reflections from the sample.
+
+Two guide magnets are installed before and after the sample magnet to maintain neutron polarization.
+The guide fields are directed along the $z$ axis, while the long-pulsed magnetic field is applied along the $y$ axis.
+Therefore, we measured the total beam polarization in the direct-beam configuration before the diffraction measurements.
 
 The same single crystal of \cufegao\ used in Ref. \cite{nakajima_stroboscopic_2024} was employed in the present study.
 The single crystal was oriented with the (HHL) plane as the scattering plane, allowing access to the magnetic reflection at $\boldsymbol{Q} = (q,q, 1.5)$ ($q=0.203$).
@@ -218,9 +218,14 @@ More details of configuration of magnet is shown in \cite{nakajima_stroboscopic_
 
 \begin{figure}[h]
     \centering
-    \includegraphics[width=\columnwidth]{figures/Setup_v1.pdf}
+    \includegraphics[width=\columnwidth]{figures/Setup_v2.pdf}
     \caption{
-    Schematic illustration of the polarized neutron diffraction experiment.}
+    Schematic of the experimental setup for stroboscopic TOF polarized neutron diffraction using a long-pulsed magnet.
+    The incident and scattered neutron beams are polarized along the $z$ axis.
+    The pulsed magnetic field is applied along the $y$ axis.
+    Guide magnets are installed before and after the sample to maintain neutron spin polarization between the polarizer and analyzer.
+    The guide fields are directed along the $z$ axis.
+    }
     \label{fig:setup}
 \end{figure}
 

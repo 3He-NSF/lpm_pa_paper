@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.11.8)  29 OCT 2026 09:26
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.11.8)  2 NOV 2026 22:03
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -286,65 +286,64 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 LaTeX Font Info:    Trying to load font information for U+msb on input line 140.
  (/usr/local/texlive/2024/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-<figures/Setup_v1.pdf, id=1, 529.98pt x 294.09875pt>
-File: figures/Setup_v1.pdf Graphic file (type pdf)
-<use figures/Setup_v1.pdf>
-Package pdftex.def Info: figures/Setup_v1.pdf  used on input line 221.
+) [1{/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
+<figures/Setup_v2.pdf, id=19, 529.98pt x 294.09875pt>
+File: figures/Setup_v2.pdf Graphic file (type pdf)
+<use figures/Setup_v2.pdf>
+Package pdftex.def Info: figures/Setup_v2.pdf  used on input line 221.
 (pdftex.def)             Requested size: 246.0pt x 136.51216pt.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-<figures/TOFdiagram_v1.pdf, id=2, 492.84125pt x 466.74374pt>
+<figures/TOFdiagram_v1.pdf, id=20, 492.84125pt x 466.74374pt>
 File: figures/TOFdiagram_v1.pdf Graphic file (type pdf)
 <use figures/TOFdiagram_v1.pdf>
-Package pdftex.def Info: figures/TOFdiagram_v1.pdf  used on input line 231.
+Package pdftex.def Info: figures/TOFdiagram_v1.pdf  used on input line 236.
 (pdftex.def)             Requested size: 246.0pt x 232.97246pt.
+
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[1{/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
 
-LaTeX Warning: A float is stuck (cannot be placed) on input line 267.
-
-
-LaTeX Warning: A float is stuck (cannot be placed) on input line 267.
+LaTeX Warning: Reference `fig:polarization' on page 2 undefined on input line 280.
 
 
-Class revtex4-2 Warning: Deferred float stuck during \clearpage processing.
+LaTeX Warning: Command \r invalid in math mode on input line 285.
 
 
-LaTeX Warning: Reference `fig:polarization' on page 2 undefined on input line 275.
+LaTeX Warning: Command \r invalid in math mode on input line 287.
 
 
-LaTeX Warning: Command \r invalid in math mode on input line 280.
-
-
-LaTeX Warning: Command \r invalid in math mode on input line 282.
-
-
-Underfull \hbox (badness 1314) in paragraph at lines 280--283
+Underfull \hbox (badness 1314) in paragraph at lines 285--288
 []\OT1/cmr/m/n/10 The wave-length of in-ter-est mag-netic re-flec-tion is
  []
 
 <figures/LPM_asymmetry_v1.pdf, id=21, 578.16pt x 433.62pt>
 File: figures/LPM_asymmetry_v1.pdf Graphic file (type pdf)
 <use figures/LPM_asymmetry_v1.pdf>
-Package pdftex.def Info: figures/LPM_asymmetry_v1.pdf  used on input line 287.
+Package pdftex.def Info: figures/LPM_asymmetry_v1.pdf  used on input line 292.
 (pdftex.def)             Requested size: 246.0pt x 184.49448pt.
 
-Underfull \hbox (badness 2213) in paragraph at lines 296--314
+Underfull \hbox (badness 2213) in paragraph at lines 301--319
 \OT1/cmr/m/n/10 tron diffrac-tion in long pulsed mag-netic fields on
  []
 
-[2 <./figures/Setup_v1.pdf> <./figures/TOFdiagram_v1.pdf> <./figures/LPM_asymmetry_v1.pdf>]
-<figures/LPM_asy_v1.pdf, id=86, 799.98875pt x 393.47pt>
+[2 <./figures/Setup_v2.pdf> <./figures/TOFdiagram_v1.pdf>]
+
+LaTeX Warning: A float is stuck (cannot be placed) on input line 319.
+
+
+LaTeX Warning: A float is stuck (cannot be placed) on input line 319.
+
+
+Class revtex4-2 Warning: Deferred float stuck during \clearpage processing.
+
+<figures/LPM_asy_v1.pdf, id=74, 799.98875pt x 393.47pt>
 File: figures/LPM_asy_v1.pdf Graphic file (type pdf)
 <use figures/LPM_asy_v1.pdf>
-Package pdftex.def Info: figures/LPM_asy_v1.pdf  used on input line 321.
+Package pdftex.def Info: figures/LPM_asy_v1.pdf  used on input line 326.
 (pdftex.def)             Requested size: 246.0pt x 120.98979pt.
- (./main.bbl) [3 <./figures/LPM_asy_v1.pdf>] (./main.aux)
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+(./main.bbl) [3 <./figures/LPM_asymmetry_v1.pdf> <./figures/LPM_asy_v1.pdf>] (./main.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-02-20>
@@ -357,13 +356,13 @@ LaTeX Warning: There were undefined references.
 Here is how much of TeX's memory you used:
  5755 strings out of 474116
  90780 string characters out of 5743682
- 1948187 words of memory out of 5000000
+ 1947187 words of memory out of 5000000
  28058 multiletter control sequences out of 15000+600000
  568241 words of font info for 73 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  71i,9n,79p,1677b,359s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmti7.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb>
-Output written on main.pdf (3 pages, 813967 bytes).
+Output written on main.pdf (3 pages, 816534 bytes).
 PDF statistics:
  171 PDF objects out of 1000 (max. 8388607)
  97 compressed objects within 1 object stream
