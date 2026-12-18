@@ -1,0 +1,376 @@
+%% ****** Start of file apstemplate.tex ****** %
+%%
+%%
+%%   This file is part of the APS files in the REVTeX 4.2 distribution.
+%%   Version 4.2a of REVTeX, January, 2015
+%%
+%%
+%%   Copyright (c) 2015 The American Physical Society.
+%%
+%%   See the REVTeX 4 README file for restrictions and more information.
+%%
+%
+% This is a template for producing manuscripts for use with REVTEX 4.2
+% Copy this file to another name and then work on that file.
+% That way, you always have this original template file to use.
+%
+% Group addresses by affiliation; use superscriptaddress for long
+% author lists, or if there are many overlapping affiliations.
+% For Phys. Rev. appearance, change preprint to twocolumn.
+% Choose pra, prb, prc, prd, pre, prl, prstab, prstper, or rmp for journal
+%  Add 'draft' option to mark overfull boxes with black boxes
+%  Add 'showkeys' option to make keywords appear
+% \documentclass[aps,prl,preprint,groupedaddress]{revtex4-2}
+% \documentclass[aps,prl,preprint,superscriptaddress]{revtex4-2}
+%\documentclass[aps,prl,reprint,groupedaddress]{revtex4-2}
+
+\documentclass[%
+ reprint,
+superscriptaddress,
+%groupedaddress,
+%unsortedaddress,
+%runinaddress,
+%frontmatterverbose,
+%preprint,
+%preprintnumbers,
+%nofootinbib,
+%nobibnotes,
+%bibnotes,
+ amsmath,amssymb,
+ aps,
+%pra,
+%prb,
+%rmp,
+%prstab,
+%prstper,
+floatfix,
+]{revtex4-2}
+
+
+\usepackage{graphicx}
+\usepackage[version=4]{mhchem}
+\AtBeginDocument{\renewcommand{\selectlanguage}[1]{}} % ref.bib の language={en} 対策
+
+\newcommand{\cufegao}{CuFe$_{1-x}$Ga$_{x}$O$_{2}$ ($x$ = 0.035)}
+
+
+% You should use BibTeX and apsrev.bst for references
+% Choosing a journal automatically selects the correct APS
+% BibTeX style file (bst file), so only uncomment the line
+% below if necessary.
+%\bibliographystyle{apsrev49-2}
+
+\begin{document}
+
+% Use the \preprint command to place your local institutional report
+% number in the upper righthand corner of the title page in preprint mode.
+% Multiple \preprint commands are allowed.
+% Use the 'preprintnumbers' class option to override journal defaults
+% to display numbers if necessary
+%\preprint{}
+
+%Title of paper
+\title{Polarized neutron diffraction in pulsed magnetic fields}
+
+% repeat the \author .. \affiliation  etc. as needed
+% \email, \thanks, \homepage, \altaffiliation all apply to the current
+% author. Explanatory text should go in the []'s, actual e-mail
+% address or url should go in the {}'s for \email and \homepage.
+% Please use the appropriate macro foreach each type of information
+
+% \affiliation command applies to all authors since the last
+% \affiliation command. The \affiliation command should follow the
+% other information
+% \affiliation can be followed by \email, \homepage, \thanks as well.
+\author{Shingo~Takahashi}
+\affiliation{Institute for Solid State Physics, The University of Tokyo, Kashiwa, Chiba 277-8581, Japan}
+\affiliation{J-PARC Center, Japan Atomic Energy Agency, Tokai, Ibaraki 319-1195, Japan}
+
+\author{Yuta~Osawa}
+\affiliation{Institute for Solid State Physics, The University of Tokyo, Kashiwa, Chiba 277-8581, Japan}
+
+\author{Yasuhiro~Inamura}
+\affiliation{J-PARC Center, Japan Atomic Energy Agency, Tokai, Ibaraki 319-1195, Japan}
+
+\author{Kazuki~Ohishi}
+\affiliation{J-PARC Center, Japan Atomic Energy Agency, Tokai, Ibaraki 319-1195, Japan}
+
+\author{Toshiaki~Morikawa}
+\affiliation{Institute for Solid State Physics, The University of Tokyo, Kashiwa, Chiba 277-8581, Japan}
+
+\author{Yukihiko~Kawamura}
+\affiliation{J-PARC Center, Japan Atomic Energy Agency, Tokai, Ibaraki 319-1195, Japan}
+
+\author{Masaki~Gen}
+\affiliation{Institute for Solid State Physics, The University of Tokyo, Kashiwa, Chiba 277-8581, Japan}
+
+\author{Hiroaki~Fujikawa}
+\affiliation{Institute for Solid State Physics, The University of Tokyo, Kashiwa, Chiba 277-8581, Japan}
+
+\author{Sharma~Vikash}
+\affiliation{Institute for Solid State Physics, The University of Tokyo, Kashiwa, Chiba 277-8581, Japan}
+
+\author{Noriki Terada}
+\affiliation{National Institute for Materials Science, Sengen 1-2-1, Tsukuba, Ibaraki 305-0047, Japan.}
+
+\author{Masao~Watanabe}
+\affiliation{J-PARC Center, Japan Atomic Energy Agency, Tokai, Ibaraki 319-1195, Japan}
+
+\author{Yoshimitsu~Kohama}
+\affiliation{Institute for Solid State Physics, The University of Tokyo, Kashiwa, Chiba 277-8581, Japan}
+
+\author{Taro~Nakajima}
+\affiliation{Institute for Solid State Physics, The University of Tokyo, Kashiwa, Chiba 277-8581, Japan}
+\affiliation{Institute of Materials Structure Science, High Energy Accelerator Research Organization, Tsukuba, Ibaraki 305-0801, Japan}
+\affiliation{RIKEN Center for Emergent Matter Science, Wako, Saitama 351-0198, Japan}
+
+%Collaboration name if desired (requires use of superscriptaddress
+%option in \documentclass). \noaffiliation is required (may also be
+%used with the \author command).
+%\collaboration can be followed by \email, \homepage, \thanks as well.
+%\collaboration{}
+%\noaffiliation
+
+\date{\today}
+
+\begin{abstract}
+Magnetic structure analysis in high magnetic fields is of great importance because a variety of novel magnetic states emerge in high magnetic fields.
+Among various experimental methods for determining magnetic structures, polarized neutron scattering is one of the most powerful techniques for determining the orientations of the magnetic moments.
+In the present study, we have developed the methodology for polarized neutron diffraction in pulsed magnetic fields by combining a pulsed neutron beam with long pulsed magnetic fields, and applied it to the field-induced magnetic phase transition in the multiferroic CuFe$_{1-x}$Ga$_x$O$_2$ ($x=0.035$). %
+We successfully observed the polarized neutron diffraction profiles of a magnetic Bragg peak at around 12 T, revealing that the system exhibits a field-induced noncollinear-to-collinear magnetic phase transition in high magnetic fields.
+
+
+\end{abstract}
+
+% insert suggested keywords - APS authors don't need to do this
+%\keywords{}
+
+%\maketitle must follow title, authors, abstract, and keywords
+\maketitle
+
+% body of paper here - Use proper section commands
+% References should be done using the \cite, \ref, and \label commands
+% Put \label in argument of \section for cross-referencing
+%\section{\label{}}
+
+%\section{Introduction}
+
+Magnetic fields are one of the most beneficial environments for materials research because they can directly influence orbital motion and spins of electrons in matter.
+A variety of emergent phenomena arising from field-induced magnetic orders have attracted considerable attention in condensed matter physics.
+For instance, geometrically frustrated magnets are known to exhibit exotic spin-lattice coupled magnetization plateau states in high magnetic fields %[前の論文から撮ってきたもので良いので、関連するRefs]. %
+The magnetic frustration can also lead to spin-driven ferroelectricity since it often induces complex low-symmetry magnetic orders, which results in field-induced nonlinear magnetoelectric effects~\cite{kimura_magnetic_2003,kimura_inversion-symmetry_2006,lawes_magnetically_2005}. %[ここにCuFeO2に関するRefを置かないこと。ここはもっとgeneralな話をするので、Tokura先生のReview論文等]%
+Topological spin orders such as magnetic skyrmion lattices and spin-hedgehog-anti-hedgehog lattices also often require magnetic fields~\cite{muhlbauer_skyrmion_2009, kurumaji_skyrmion_2019, seki_formation_2012}.
+Although the skyrmion lattices were originally discovered in relatively low magnetic fields in chiral ferromagnets, subsequent studies have revealed various topologically-nontrivial spin states and their critical phenomena in high magnetic fields~\cite{kanazawa_critical_2016,fujishiro_topological_2019,khanh_nanometric_2020}.
+To explore these field-induced magnetic phases, high-field magnet technologies have been extensively developed.
+
+Meanwhile, neutron diffraction has played a central role in elucidating magnetic structures because it directly probes Fourier-transform of spatial arrangements of magnetic moments in materials.
+In particular, polarized neutron diffraction provides information on the orientation of magnetic moments by exploiting the spin-dependent scattering of neutrons.
+However, neutron diffraction experiments under high magnetic fields remain technically challenging.
+Although superconducting magnets provide steady magnetic fields, their maximum fields are generally limited to approximately 14 T.
+It was also demonstrated that pulsed magnetic fields can be utilized for neutron scattering experiments~\cite{nojiri_neutron_2011, nojiri_neutron_1992, fogh_magnetic_2020, duc_40-tesla_2018}.
+In conventional short pulsed fields, however, the widths of the pulsed magnetic fields are often limited to several milliseconds, in which only a small fraction of the incident neutrons can satisfy the high-field condition. %
+For polarized neutron diffraction, there was another concern that the rapid temporal variation of the pulsed magnetic fields may depolarize the neutron beam.
+
+We recently performed stroboscopic time-of-flight (TOF) unpolarized neutron diffraction using a long pulsed magnet at the Materials and Life Science Experimental Facility (MLF) of the Japan Proton Accelerator Research Complex (J-PARC) \cite{nakajima_stroboscopic_2024}.
+The long pulsed magnet is driven by a power supply based on electric double-layer capacitors (EDLCs), which extends the duration of the field pulse to more than 100~ms.
+This technique enables us to measure neutron TOF diffraction data using a broad neutron wavelength range under high magnetic fields. %
+As a result, the previous experiments successfully observed field-induced magnetic Bragg reflections and their magnetic-field dependence in the triangular-lattice antiferromagnets CuFeO$_2$ and CuFe$_{1-x}$Ga$_x$O$_2$ ($x=0.035$) up to 14 T.
+
+In the present study, we demonstrated  polarized neutron diffraction using the long pulsed magnetic fields and applied this technique to the field-induced phase transition in CuFe$_{1-x}$Ga$_x$O$_2$ ($x=0.035$).
+We showed that the neutron polarization was maintained even in the pulsed magnetic field, revealing that the long pulsed magnetic field can be regarded as a quasistatic magnetic field on the time scale of neutrons flying from the polarizer to the analyzer.
+We then measure the polarization of neutrons scattered by a magnetic Bragg reflection from a single-crystal sample and find a significant change in the polarization above 10~T.
+These data indicates a noncollinear-to-collinear magnetic phase transition, which is consistent with the disappearance of the spin-driven ferroelectricity in the field-induced transition.
+
+The target compound CuFe$_{1-x}$Ga$_x$O$_2$ has a rhombohedral crystal structure belonging to the space group of $R\bar{3}m$ at room temperature. %
+In this letter, we employ the hexagonal basis for the rhombohedral structure for convenience. %
+This compound is composed of triangular lattice layers of Fe$^{3+}$ ions stacked along the $c$ axis. %
+Owing to strong geometrical frustration arising from the antiferromagnetic interactions between the Fe$^{3+}$ moments on the triangular lattice, this compound exhibits a variety of magnetic phases at low temperatures depending on temperature and nonmagnetic substitution.
+As for the $x=0.035$ compound, the magnetic ground state was determined to be the screw-type magnetic order with the incommensurate magnetic propagation vector ($q$-vector) of $\mbox{\boldmath $q$}=(q,q,3/2)$ ($q \sim 0.203$) described by the hexagonal notation below 7 K in zero magnetic field~\cite{nakajima_comprehensive_2009}. %
+Note that the crystal structure has the threefold rotational symmetry, and that there are also two equivalent $q$-vectors, specifically $(q,-2q,3/2)$ and $(-2q,q,3/2)$. %
+The screw-type magnetic modulation propagating within the triangular-lattice plane of the rhombohedral crystal can induce polar symmetry in the system, leading to spontaneous electric polarization along the screw axis~\cite{arima_ferroelectricity_2007}.
+
+By applying a magnetic field along the $c$ axis, this system exhibits a field-induced magnetic phase transition. %
+Previous magnetization and electric polarization measurements \cite{seki_cufegao2_2009} revealed that the magnetization shows a step-like change at around 10 T, above which the spin-driven electric polarization disappears.
+This suggests that the inversion symmetry is restored by the field-induced phase transition.
+In Figs. 1(a) and 1(b), we show the results of the previous unpolarized neutron diffraction on CuFe$_{1-x}$Ga$_x$O$_2$ ($x=0.035$) under long pulsed magnetic fields~\cite{nakajima_stroboscopic_2024}. %
+Below the critical magnetic field, we observed an incommensurate magnetic Bragg reflection at $(0.203,0.594,0.5)$, which is assigned to a satellite reflection with the $q$-vector of $(q,-2q,3/2)$ from the reciprocal lattice point of $(0,1,-1)$, as shown in Fig. 1(a). %
+Another magnetic Bragg reflection was observed at $(0.297, 0.406, 0.5)$, which appears because of the zone folding caused by the lattice distortion associated with the magnetic order.
+In the field-induced phase, the reflection at $(0.203, 0.594, 0.5)$ remains, whereas the zone-folding reflection disappears, shown in Fig.~\ref{fig:unpolarized}(b).
+These results indicate that the crystal symmetry is partially restored and that the $q$ vector of the field-induced phase is close to that of the ground state.
+However, they are insufficient to determine the symmetry of the magnetic structure in the field-induced phase and the origin of the disappearance of the spin-driven ferroelectricity in high fields. %
+This motivates us to perform polarized neutron diffraction in long pulsed magnetic fields.
+
+
+\begin{figure}[h]
+    \centering
+    % \includegraphics[width=\columnwidth]{figures/Fig7_03.pdf}
+    \includegraphics[width=\columnwidth]{figures/LPM_Unpol_temp.pdf}
+    \caption{Stroboscopic neutron diffraction results on CuFe$_{1-x}$Ga$_x$O$_2$ with $x$ = 0.035.
+    Intensity maps on the ($h, k, 1/2$) plane (a) below and (b) above the critical field.
+    These data are obtained by applying the long pulsed magnetic field generated with the charging voltage of 254 V 80 times at 4 K.
+    Solid arrows in (a) and (b) indicate the positions of the magnetic Bragg peaks in each phase.
+    Adapted from Ref.~\cite{nakajima_stroboscopic_2024}.}
+    \label{fig:unpolarized}
+\end{figure}
+
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/Setup_v4.pdf}
+    \caption{
+    Schematic illustration of the setup for the polarized neutron diffraction experiment.
+    (a) Configuration for measuring a magnetic Bragg reflection.
+    (b) Configuration for evaluating the beam polarization.}
+    \label{fig:setup}
+\end{figure}
+
+
+The polarized neutron diffraction experiment was carried out at the small-angle and wide-angle neutron TOF diffractometer TAIKAN in MLF of J-PARC.
+The experimental setup is shown in Fig.\ref{fig:setup}.
+We used the same single crystal of \cufegao, the long pulsed magnet, and the closed-cycle refrigerator as those used in our previous study~\cite{nakajima_stroboscopic_2024}. %
+The sample was cooled to 3~K  by the refrigerator. %
+The magnetic field was applied parallel to the $c$ axis of the crystal. %
+The magnet has conical windows with the opening angle of $\pm 30^{\circ}$ for incident and scattered neutrons as shown in Fig. \ref{fig:setup}.
+When measuring the magnetic reflection at $(0.203,0.594,0.5)$, the magnet and the sample were rotated by $29^{\circ}$ about the vertical direction, so that the target reflection had the scattering angle of $45.9^{\circ}$.
+
+
+The incident pulsed white neutron beam at TAIKAN has a wavelength range of 0.7--7.7~\AA, and was polarized by a V-shaped Fe/Si supermirror\cite{takata_design_2015}. %
+To analyze the spin state of the scattered neutrons, we employed the spin analyzer system developed in Ref.~\cite{development_analysis_TAIKAN}, which consists of a curved supermirror and a Soller collimator.
+Since only a narrow solid angle can be covered by this analyzer system, we positioned the analyzer so as to cover the magnetic reflection at $(0.203,0.594,0.5)$.
+The coverage of the analyzer in the reciprocal lattice space is schematically shown by the dotted rectangles in Fig. \ref{fig:unpolarized}.
+To maintain the neutron spin polarization, we also installed two guide magnets producing vertical magnetic fields upstream and downstream of the pulsed magnet.
+The neutron spin polarization was vertical in the upstream guide field, and it followed the direction of the pulsed magnetic field at the sample position, and was then rotated back to the vertical direction by the downstream guide field and the analyzer.
+
+
+
+
+% 1. 磁石の基本仕様：装置を特定できる情報を簡潔に記載する。
+% 2. 今回の実験条件：実際に使用した磁場強度、パルス幅、温度、磁場方向などを具体的に記載する。
+% 3. 既報との差分：磁石や測定系に変更を加えた場合、その内容を明示する。
+% 4. 先行研究の引用：磁石の設計・製作・性能評価については、既報を引用して重複した説明を避ける。
+% 特に注意してほしいのは、装置の仕様（capability）と今回の実験で達成した条件（actual experimental conditions）を混同しないことです。
+% 例えば、既報で15 Tまで繰り返し使用できることが示されていても、今回の実験で10 Tまでしか使用していなければ、実験条件としては10 Tと記載する必要があります。
+
+
+Figure~\ref{fig:tofdiagram} shows the temporal profile of the long pulsed magnetic field generated at a charging voltage of $V_\mathrm{c} = 250$~V, together with the TOF diagram of the incident neutrons. %
+The data measured by different neutron pulses were numbered starting from a trigger for the application of each pulsed magnetic field. In the following, we refer to these numbers as frame numbers.
+The magnetic field reaches a maximum of approximately 12~T and then gradually decreases. %
+In the TOF diagram, the light and dark blue lines represent neutrons with wavelengths of 2 and 5~\AA, respectively, and the horizontal line indicates the sample position, located 14.35~m from the moderator. %
+The shaded regions thus indicate the time windows in which neutrons with wavelengths of 2--5~\AA{} arrive at the sample position.
+The magnetic reflection of $(0.203, 0.594, 0.5)$ appears at $\lambda = 2.83$~\AA, which falls within this range.
+The time windows for the \#2 and \#3 frames are located in the field region above $H_\mathrm{c} = 10$~T, indicating that the data obtained with these pulses correspond to the field-induced phase.
+The pulsed magnetic field was applied repeatedly at intervals of 10~min.
+After accumulating data over a number of field pulses, we extracted the data for specific neutron pulse numbers using the UTSUSEMI software~\cite{inamura_development_2013}.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/TOFdiagram_v2.pdf}
+    \caption{
+    Comparisons among the time-of-flight (TOF) diagram, the temporal profile of the long pulsed magnetic field generated with a charging voltage ($V_c$) of 250 V, and the kicker signals for neutron pulse generation.
+    }
+    \label{fig:tofdiagram}
+\end{figure}
+
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\columnwidth]{figures/LPM_asymmetry_v3.pdf}
+    \caption{
+    Wavelength dependence of the beam polarization.
+    Gray symbols denote the data obtained with a constant current of 3~A.
+    Colored symbols denote the data obtained during the long-pulse magnetic field, summed over the frames \#2--\#3, \#5--\#6, and \#25--\#33.
+    The data were accumulated over 19 and 27 magnetic field pulses for the flipper-off and flipper-on configurations, respectively.}
+    \label{fig:total_pol}
+\end{figure}
+
+We first evaluated the beam polarization in the pulsed magnetic fields by measuring the spin asymmetry of the direct beam.
+The magnetic field was applied parallel to the incident beam, as shown in Fig.~\ref{fig:setup}(b).
+The analyzer and the guide magnet, both located after the sample were aligned along the direct beam, and the intensity of the direct beam was measured with the ultra-small-angle detectors.
+The incident neutron spins were controlled by the spin flipper installed between the polarizer and the sample.
+% The intensities of $I_\mathrm{off}(\lambda)$ and $I_\mathrm{on}(\lambda)$ are the intensity when neutron spin flipper off and on,respectively.
+The beam polarization $P_0(\lambda)$ at a neutron wavelength $\lambda$ is given by
+\begin{equation}
+    P_0(\lambda) = \frac{I_\mathrm{off}(\lambda)-I_\mathrm{on}(\lambda)}{I_\mathrm{off}(\lambda)+I_\mathrm{on}(\lambda)},
+\end{equation}
+where $I_\mathrm{off}(\lambda)$ and $I_\mathrm{on}(\lambda)$ are the averaged intensities measured with the spin flipper off and on, respectively.
+Figure~\ref{fig:total_pol} shows the $P_0(\lambda)$ in the pulsed magnetic field. %
+The pulsed magnetic field was applied 19 times with the spin flipper off and 27 times with the spin flipper on. %
+Since the counting rate of the ultra small-angle detectors was relatively low, we summed up the data of \#2 and \#3 frames, for which the averaged magnetic field is 11.9 T.
+Similarly, we also summed up the data for frames \#5 and \#6 (3.8 T) and \#25 -- \#33 frames (1.2 T).
+For comparison, we also measured $P_0(\lambda)$ in a steady magnetic field of 1~mT by applying a constant current of 3~A to the magnet, as shown by gray symbols in Fig. \ref{fig:total_pol}.
+The wavelength dependence of $P_0$ in the long pulsed magnetic field agrees with that in the steady field, demonstrating that the beam polarization is maintained even in magnetic fields up to 12~T. %
+
+
+
+
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=\textwidth]{figures/LPM_main_v3.pdf}
+    \caption{(a)--(c) Diffraction profiles of the magnetic Bragg reflection at $(0.203, 0.594, 0.5)$ measured with the spin flipper off ($I_\mathrm{OFF}$, blue) and on ($I_\mathrm{ON}$, red), at (a) 11.9~T (frames \#2--\#3), (b) 3.8~T (frames \#5--\#6), and (c) 1.2~T (frames \#25--\#33).
+    (d) Magnetization curve of \cufegao at ** K.
+    (e) Magnetic-field dependence of $P/P_0$, where $P$ is the polarization of the neutrons scattered by the magnetic Bragg reflection and $P_0$ is the beam polarization.
+    The horizontal arrows above (d) denote the field ranges of the magnetic structures shown in (f) and (g).
+    (f), (g) Schematic illustrations of (f) the elliptic screw-type magnetic structure and (g) the collinear ferrimagnetic structure with a 3-up-2-down arrangement.}
+    \label{fig:polarization_analysis}
+\end{figure*}
+%\subsection{Polarization analysis of a magnetic reflection}
+
+Next we measured the magnetic Bragg reflection of \cufegao \ at 4K. %
+The orientations of the pulsed magnet with the sample and the analyzer were set to be those as shown in Fig. \ref{fig:setup}(a).
+We applied long pulsed magnetic fields with a charging voltage of 250~V 62 times with the spin flipper off and 61 times with it on, to measure the corresponding intensities ($I_\mathrm{OFF}$ and $I_\mathrm{ON}$, respectively).
+In neutron scattering measurements, an intensity of a magnetic Bragg reflection is proportional to a square of Fourier-transformed magnetization projected onto the plane perpendicular to the scattering vector for the reflection.
+By applying the uniaxial polarization analysis, we can separate the intensity into two components; the non-spin-flip (NSF) and spin-flip (SF) intensities are proportional to the magnetization components parallel and perpendicular to the neutron polarization, respectively~\cite{squires_introduction_1996}. %[Squiresでも引用しておきましょうか].
+In the present experiment, the NSF and SF scattering correspond to $I_\mathrm{OFF}$ and $I_\mathrm{ON}$, respectively. Since the neutron polarization was parallel or antiparallel to the $c$ axis at the sample position, the former and the latter represent $c$-axis and in-plane components of the magnetic moments, respectively.
+
+
+
+
+
+
+
+
+Figure \ref{fig:polarization_analysis} (a) shows the data for which the frames of \#2 and \#3 were summed up, and Fig. \ref{fig:polarization_analysis}(b) also does those for \#5 and \#6 in the same manner. %
+At 3.8 T (Fig.~\ref{fig:polarization_analysis}(b)), we found that $I_\mathrm{OFF}$ and $I_\mathrm{ON}$ are comparable to each other, which is consistent with the elliptic screw-type magnetic structure reported in the previous study, as shown in Fig. \ref{fig:polarization_analysis}(e).
+At  11.9~T [Fig.~\ref{fig:polarization_analysis}(a)], $I_\mathrm{OFF}$ was enhanced, whereas $I_\mathrm{ON}$ was remarkably suppressed.
+Figure~\ref{fig:polarization_analysis}(d) shows the magnetic-field dependence of the polarization of the neutrons scattered by the magnetic Bragg reflection,
+\begin{equation}
+    P = \frac{I_\mathrm{OFF}-I_\mathrm{ON}}{I_\mathrm{OFF}+I_\mathrm{ON}}.
+\end{equation}
+For correcting the effect of the imperfect polarization of the incident neutron beam, we divided these values by the beam polarization $P_0$, which is 0.66 at the wavelength satisfying the Bragg condition for the magnetic reflection.
+In the low-field region, the values of $P/P_0$ is consistent with those calculated from the magnetic structure in zero field.
+By contrast, at  11.9 T, $P/P_0$ reaches nearly 1, suggesting that the magnetic scattering in the field-induced phase is entirely NSF scattering.
+This indicates that the magnetic moments in the material have only c-axis components, parallel or antiparallel to the external field and to the neutron spin, and that they are arranged with the periodicity corresponding to this $q$ vector, which is close to $(1/5, 1/5, 3/2)$ found in the 1/5 magnetization plateau phase in the undoped CuFeO2[ref].
+Therefore, we conclude that the field-induced phase is a collinear ferrimagnetic structure with a 3-up-2-down arrangement, as shown in Fig. \ref{fig:polarization_analysis}(f).
+Note that the wavenumber $q$ does not exactly coincide with the commensurate value of 1/5 in the field-induced phase, as shown in Fig. \ref{fig:polarization_analysis}(a). %
+One possible interpretation is that the 3-up-2-down collinear order contains the magnetic domain walls at which the phase of the magnetic modulation is shifted. %
+We also note that the data point at approximately 8~T, obtained with frame \#4, shows $P/P_0 \approx 0.9$, which is much larger than the values in the low-field region.
+This result implies that the elliptic screw-type structure is distorted to have a relatively large $c$-axis component near the critical field.
+
+
+
+
+As mentioned above, the ferroelectricity in this system originates from the screw-type magnetic structure, which breaks the mirror symmetry. %
+In contrast, the collinear magnetic order in the field-induced phase preserves the mirror symmetry, and thus the spin-driven ferroelectric polarization should disappear.
+The present polarized neutron diffraction measurements in long pulsed magnetic fields have concluded that the disappearance of the spin-driven ferroelectricity is attributed to the field-induced noncollinear-to-collinear magnetic phase transition in CuFe$_{1-x}$Ga$_x$O$_2$ ($x=0.035$).
+%This result demonstrates the usefulness of polarized neutron magnetic structure analysis in high magnetic fields.<-これはこの段落の結論ではない。
+
+In the present study, the narrow angular coverage of the supermirror analyzer was sufficient because the magnetic peaks in the ground state and in the field-induced phase appear at nearby positions in reciprocal space. %
+% In the present study, the polarization analyzer using the supermirror and collimator worked well because the peak positions in the ground state and the field-induced phase were close to each other. %
+However, in general, magnetic phase transitions are often accompanied by abrupt changes of the $q$-vectors. %
+To perform polarization analysis over a wide region of reciprocal space, $^3$He neutron spin filters would be advantageous.
+% To cover a wide reciprocal lattice space with polarization analysis, it would be favorable to employ $^3$He neutron spin filters.
+Although $^3$He neutron spin filters are known to be sensitive to stray magnetic fields from the sample environment, pulsed magnets generally have relatively small stray fields since their coils can be much smaller than those of superconducting magnets.
+Thus, the combination of the long pulsed magnetic field and a $^3$He spin filter would be a promising challenge in the future.
+We also note here that the magnitudes of the pulsed magnetic field can be increased further.
+In fact, it was demonstrated that a magnetic field of 20~T has been generated by a similar long pulsed magnet with EDLCs, suggesting that the polarized neutron diffraction with long pulsed magnetic fields will be one of the most powerful tools to elucidate magnetic structures in high magnetic fields. %
+
+
+The neutron diffraction experiment at BL15 of J-PARC MLF was carried out under Proposal No.~2022L0301.
+This work was supported by JSPS KAKENHI Grant Number JP25H00600, Grant-in-Aid for JSPS Fellows JP25KJ0050.
+
+\bibliography{ref}
+
+\end{document}
+%
+% ****** End of file apstemplate.tex ******
