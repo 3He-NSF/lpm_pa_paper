@@ -26,47 +26,45 @@ Control: production of article title (0) allowed
 Control: page (0) single
 Control: year (1) truncated
 Control: production of eprint (0) enabled
-Warning--can't use both volume and number fields in takata_design_2015
-Warning--can't use both volume and number fields in morikawa_development_2024
 You've used 28 entries,
             6079 wiz_defined-function locations,
-            1838 strings with 22563 characters,
-and the built_in function-call counts, 42219 in all, are:
-= -- 2144
-> -- 1721
-< -- 309
+            1834 strings with 22173 characters,
+and the built_in function-call counts, 41740 in all, are:
+= -- 2116
+> -- 1719
+< -- 307
 + -- 504
 - -- 464
-* -- 7306
-:= -- 3513
+* -- 7210
+:= -- 3480
 add.period$ -- 26
 call.type$ -- 28
-change.case$ -- 110
+change.case$ -- 104
 chr.to.int$ -- 38
-cite$ -- 30
-duplicate$ -- 3799
-empty$ -- 2865
+cite$ -- 28
+duplicate$ -- 3738
+empty$ -- 2817
 format.name$ -- 962
-if$ -- 8630
+if$ -- 8539
 int.to.chr$ -- 1
 int.to.str$ -- 35
-missing$ -- 580
+missing$ -- 569
 newline$ -- 130
 num.names$ -- 78
-pop$ -- 1470
+pop$ -- 1460
 preamble$ -- 1
 purify$ -- 130
 quote$ -- 0
-skip$ -- 1498
+skip$ -- 1486
 stack$ -- 0
-substring$ -- 708
-swap$ -- 4038
-text.length$ -- 224
+substring$ -- 706
+swap$ -- 3973
+text.length$ -- 222
 text.prefix$ -- 0
 top$ -- 10
 type$ -- 519
-warning$ -- 3
+warning$ -- 1
 while$ -- 86
 width$ -- 0
-write$ -- 259
-(There were 3 warnings)
+write$ -- 253
+(There was 1 warning)
