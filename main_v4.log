@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.22)  23 DEC 2026 16:12
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.22)  23 DEC 2026 16:36
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -332,10 +332,10 @@ Package pdftex.def Info: figures/LPM_main_v3.pdf  used on input line 279.
 (pdftex.def)             Requested size: 510.0pt x 201.16985pt.
 [3 <./figures/TOFdiagram_v2.pdf> <./figures/LPM_asymmetry_v3.pdf>]
 
-LaTeX Warning: Command \r invalid in math mode on input line 333.
+LaTeX Warning: Command \r invalid in math mode on input line 334.
 
 [4 <./figures/LPM_main_v3.pdf>]
-Underfull \hbox (badness 1789) in paragraph at lines 361--363
+Underfull \hbox (badness 1789) in paragraph at lines 362--364
 []\OT1/cmr/m/it/10 Acknowledgments\OT1/cmr/m/n/10 ---The neu-tron diffrac-tion ex-per-i-
  []
 
@@ -382,9 +382,9 @@ Here is how much of TeX's memory you used:
  34695 multiletter control sequences out of 15000+600000
  636883 words of font info for 74 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 71i,6n,79p,1499b,361s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 71i,6n,79p,1499b,359s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb>
-Output written on main_v4.pdf (6 pages, 1582970 bytes).
+Output written on main_v4.pdf (6 pages, 1583138 bytes).
 PDF statistics:
  217 PDF objects out of 1000 (max. 8388607)
  120 compressed objects within 2 object streams
