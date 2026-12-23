@@ -1,4 +1,4 @@
-This is BibTeX, Version 0.99d (TeX Live 2024)
+This is BibTeX, Version 0.99e (TeX Live 2026)
 Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: main.aux
 The style file: apsrev4-2.bst
@@ -13,6 +13,7 @@ Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Database file #1: mainNotes.bib
 Database file #2: ref.bib
+Warning--I didn't find a database entry for ""
 control{REVTEX42Control}, control.key{N/A}, control.author{N/A}, control.editor{N/A}, control.title{N/A}, control.pages{N/A}, control.year{N/A}, control.eprint{N/A}, 
 control{apsrev42Control}, control.key{N/A}, control.author{08}, control.editor{1}, control.title{0}, control.pages{0}, control.year{1}, control.eprint{N/A}, 
 Warning--jnrlst (dependency: not reversed) set 1
@@ -29,37 +30,37 @@ Control: production of eprint (0) enabled
 Warning--can't use both volume and number fields in takata_design_2015
 You've used 4 entries,
             6079 wiz_defined-function locations,
-            1655 strings with 16250 characters,
-and the built_in function-call counts, 5173 in all, are:
-= -- 171
+            1653 strings with 16046 characters,
+and the built_in function-call counts, 5083 in all, are:
+= -- 163
 > -- 217
 < -- 66
-+ -- 68
++ -- 66
 - -- 74
-* -- 937
-:= -- 399
+* -- 911
+:= -- 391
 add.period$ -- 2
 call.type$ -- 4
-change.case$ -- 12
+change.case$ -- 10
 chr.to.int$ -- 14
 cite$ -- 5
-duplicate$ -- 514
-empty$ -- 308
+duplicate$ -- 506
+empty$ -- 300
 format.name$ -- 114
-if$ -- 973
+if$ -- 957
 int.to.chr$ -- 1
 int.to.str$ -- 11
 missing$ -- 80
 newline$ -- 58
 num.names$ -- 6
-pop$ -- 186
+pop$ -- 196
 preamble$ -- 1
 purify$ -- 10
 quote$ -- 0
-skip$ -- 156
+skip$ -- 150
 stack$ -- 0
-substring$ -- 59
-swap$ -- 541
+substring$ -- 57
+swap$ -- 529
 text.length$ -- 28
 text.prefix$ -- 0
 top$ -- 10
@@ -67,5 +68,5 @@ type$ -- 61
 warning$ -- 2
 while$ -- 16
 width$ -- 0
-write$ -- 69
-(There were 2 warnings)
+write$ -- 67
+(There were 3 warnings)
