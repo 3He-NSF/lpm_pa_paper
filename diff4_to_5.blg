@@ -1,0 +1,70 @@
+This is BibTeX, Version 0.99e (TeX Live 2026)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: diff4_to_5.aux
+The style file: apsrev4-2.bst
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Database file #1: diff4_to_5Notes.bib
+Database file #2: ref.bib
+control{REVTEX42Control}, control.key{N/A}, control.author{N/A}, control.editor{N/A}, control.title{N/A}, control.pages{N/A}, control.year{N/A}, control.eprint{N/A}, 
+control{apsrev42Control}, control.key{N/A}, control.author{08}, control.editor{1}, control.title{0}, control.pages{0}, control.year{1}, control.eprint{N/A}, 
+Warning--jnrlst (dependency: not reversed) set 1
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 9000 items from 6000.
+apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+Control: key (0) 
+Control: author (8) initials jnrlst
+Control: editor formatted (1) identically to author
+Control: production of article title (0) allowed
+Control: page (0) single
+Control: year (1) truncated
+Control: production of eprint (0) enabled
+You've used 31 entries,
+            6079 wiz_defined-function locations,
+            1855 strings with 23131 characters,
+and the built_in function-call counts, 47772 in all, are:
+= -- 2388
+> -- 2003
+< -- 351
++ -- 586
+- -- 540
+* -- 8313
+:= -- 3957
+add.period$ -- 29
+call.type$ -- 31
+change.case$ -- 116
+chr.to.int$ -- 41
+cite$ -- 31
+duplicate$ -- 4258
+empty$ -- 3222
+format.name$ -- 1123
+if$ -- 9791
+int.to.chr$ -- 1
+int.to.str$ -- 38
+missing$ -- 646
+newline$ -- 139
+num.names$ -- 87
+pop$ -- 1647
+preamble$ -- 1
+purify$ -- 145
+quote$ -- 0
+skip$ -- 1691
+stack$ -- 0
+substring$ -- 802
+swap$ -- 4562
+text.length$ -- 260
+text.prefix$ -- 0
+top$ -- 10
+type$ -- 590
+warning$ -- 1
+while$ -- 95
+width$ -- 0
+write$ -- 277
+(There was 1 warning)

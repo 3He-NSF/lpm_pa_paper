@@ -1,15 +1,15 @@
 # Fdb version 4
-["bibtex main_v5"] 1798099789.35374 "main_v5.aux" "main_v5.bbl" "main_v5" 1798100091.39891 0
-  "./main_v5Notes.bib" 1798100091.19585 104 4d8bb863c86f3d7b03a471e9d4707f34 ""
+["bibtex main_v5"] 1798106231.6942 "main_v5.aux" "main_v5.bbl" "main_v5" 1798108538.26312 0
+  "./main_v5Notes.bib" 1798108538.04542 104 4d8bb863c86f3d7b03a471e9d4707f34 ""
   "./ref.bib" 1798099788.5701 39535 51a5268593b3823995b521d20c3ac5dd ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/revtex/apsrev4-2.bst" 1601932770 69609 e9dea59f0e753ccda3ddc8f5806d846d ""
-  "main_v5.aux" 1798100091.19536 8742 9d94740199097ea2c9e5c1e2ce73c383 "pdflatex"
+  "main_v5.aux" 1798108538.04503 8743 79f8f90d7018ac65a7e20901ccb22627 "pdflatex"
   (generated)
   "main_v5.bbl"
   "main_v5.blg"
   (rewritten before read)
-["pdflatex"] 1798100090.86686 "/Users/shingo_macmini_m6/Documents/Paper/lpm_pa_paper/main_v5.tex" "main_v5.pdf" "main_v5" 1798100091.39903 0
-  "/Users/shingo_macmini_m6/Documents/Paper/lpm_pa_paper/main_v5.tex" 1798100090.75762 29845 45a927699122489184c45ccef3e60f28 ""
+["pdflatex"] 1798108537.71391 "/Users/shingo_macmini_m6/Documents/Paper/lpm_pa_paper/main_v5.tex" "main_v5.pdf" "main_v5" 1798108538.26324 0
+  "/Users/shingo_macmini_m6/Documents/Paper/lpm_pa_paper/main_v5.tex" 1798108537.60123 29848 10243db1dffed3bbe7b991fa4d7ff706 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmbsy5.tfm" 1246382020 1120 1e8878807317373affa7f7bba4cf2f6a ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmbsy7.tfm" 1246382020 1120 7f9f170e8aa57527ad6c49feafd45d54 ""
@@ -94,12 +94,12 @@
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "figures/LPM_Unpol_temp.pdf" 1798007641.06483 279440 11d743eb5179edf3772a0897069e1d1f ""
   "figures/LPM_asymmetry_v4.pdf" 1798098439 18857 695e0d62a66652a7b0da75e7c333cf63 ""
-  "figures/LPM_main_v4.pdf" 1798097493 121728 3c6db8d4b6ded56dc705e2374e167819 ""
+  "figures/LPM_main_v4.pdf" 1798108482 121625 ffc7fe79e621b6bded00a15ba49c8e94 ""
   "figures/Setup_v4.pdf" 1798007641.07033 895293 8a3e106cc03669c2a44cb65b50f5c421 ""
   "figures/TOFdiagram_v2.pdf" 1798007641.07331 73222 ad9cf5ab030c7da9be1c142dc29d3baa ""
-  "main_v5.aux" 1798100091.19536 8742 9d94740199097ea2c9e5c1e2ce73c383 "pdflatex"
-  "main_v5.bbl" 1798099789.41542 34915 44d9b6d303182bca6ca4f0b0c055ab85 "bibtex main_v5"
-  "main_v5.tex" 1798100090.75762 29845 45a927699122489184c45ccef3e60f28 ""
+  "main_v5.aux" 1798108538.04503 8743 79f8f90d7018ac65a7e20901ccb22627 "pdflatex"
+  "main_v5.bbl" 1798106231.75595 34915 44d9b6d303182bca6ca4f0b0c055ab85 "bibtex main_v5"
+  "main_v5.tex" 1798108537.60123 29848 10243db1dffed3bbe7b991fa4d7ff706 ""
   (generated)
   "main_v5.aux"
   "main_v5.log"
